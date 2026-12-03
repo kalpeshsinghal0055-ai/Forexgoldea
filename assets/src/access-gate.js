@@ -11,7 +11,7 @@
 (function () {
   'use strict';
   var FORM = 'https://get.forexgoldea.com/get/forexgoldea';
-  var PARTNER = 'https://clicks.pipaffiliates.com/c?c=995094&l=en&p=1';
+  var PARTNER = 'https://account.markets4you.online/en/user-registration/?affid=tngnqvl';
   var box = null;
 
   function build() {
@@ -30,7 +30,7 @@
       '<div style="font-size:11.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;' +
       'color:#ddba76;margin-bottom:12px">Before the form</div>' +
       '<div id="ag-title" role="heading" aria-level="2" style="margin:0 0 11px;font-size:25px!important;' +
-      'font-weight:600;letter-spacing:-.03em;line-height:1.22;color:#f4f1e9">Have you opened an XM account yet?</div>' +
+      'font-weight:600;letter-spacing:-.03em;line-height:1.22;color:#f4f1e9">Have you opened a Markets4you account yet?</div>' +
       '<p style="margin:0 0 24px;font-size:15px;line-height:1.65;color:#b5b9ad">' +
       'The EA is paid for by partner commission rather than by you, so access is tied to an account ' +
       'opened through our link. Your deposit stays in your own account.</p>' +
@@ -41,7 +41,7 @@
       '<a class="ag-no" href="' + PARTNER + '" target="_blank" rel="sponsored nofollow noopener" ' +
       'style="display:block;text-align:center;padding:14px 20px;border-radius:10px;font-weight:600;font-size:15px;' +
       'text-decoration:none;background:#10120f;border:1px solid #ddba76;color:#ddba76">' +
-      'Not yet &mdash; open an XM account &#8599;</a>' +
+      'Not yet &mdash; open a Markets4you account &#8599;</a>' +
       '</div>' +
       '<button class="ag-close" type="button" aria-label="Close" ' +
       'style="margin:19px auto 0;display:block;background:none;border:0;color:#868c7c;font-size:13px;cursor:pointer">' +
